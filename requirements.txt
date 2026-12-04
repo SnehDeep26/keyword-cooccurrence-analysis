@@ -3,3 +3,4 @@ numpy
 nltk
 networkx
 matplotlib
+ipykernel
