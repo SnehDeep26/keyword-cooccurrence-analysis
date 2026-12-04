@@ -14,6 +14,8 @@ The dataset provided for this project is `keywords_data.csv`, located in the `da
 - One article title column
 - Twelve keyword columns
 - Missing values in some keyword columns
+- 49 rows contain keywords
+- 17 rows do not contain keywords and do not contribute to the network 
 
 The original dataset is kept unchanged.
 
@@ -33,6 +35,7 @@ The original dataset is kept unchanged.
 keyword-cooccurrence-analysis/
 ├── data/
 │   └── keywords_data.csv
+├── adjacency_matrix_example.png
 ├── notebook.ipynb
 ├── requirements.txt
 ├── README.md
@@ -63,6 +66,8 @@ pip install -r requirements.txt
 | Highest node degree | 166 |
 | Highest node strength | 265 |
 | Highest edge weight | 11 |
+| Pearson correlation | 0.993 |
+| Edges with weight 1 | 90.8% |
 
 Organizational behavior has the highest degree and strength in the network. Organizational behavior and organizational effectiveness are the most frequent keyword pair.
 
